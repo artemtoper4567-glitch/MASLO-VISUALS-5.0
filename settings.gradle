@@ -9,4 +9,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'maslo-visuals'
+rootProject.name = 'maslovisuals'
