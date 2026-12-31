@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.17.10'
+    id 'fabric-loom' version '1.9.2'
     id 'maven-publish'
 }
 
@@ -29,4 +29,3 @@ java {
     sourceCompatibility = JavaVersion.VERSION_21
     targetCompatibility = JavaVersion.VERSION_21
 }
-
